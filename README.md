@@ -1,11 +1,10 @@
-
 # Sales Forecasting & Business Analytics
 
-An end-to-end data analytics and sales forecasting project using Python, Power BI, and Tableau to analyze historical business performance and forecast future sales.
+An end-to-end data analytics and sales forecasting project using Python and Power BI to analyze historical business performance and forecast future sales.
 
 ## Project Overview
 
-This project focuses on analyzing Superstore sales data from 2009 to 2012 to identify business trends, evaluate profitability, understand customer and product performance, and forecast sales for 2013.
+This project analyzes Superstore sales data from 2009 to 2012 to identify business trends, evaluate profitability, understand customer and product performance, and forecast sales for 2013.
 
 The project includes data cleaning, exploratory data analysis, business analysis, forecasting model development, and interactive dashboard development.
 
@@ -28,7 +27,6 @@ The project includes data cleaning, exploratory data analysis, business analysis
 | Matplotlib / Seaborn | Data visualization |
 | Scikit-learn | Forecasting model development |
 | Power BI | Interactive dashboards |
-| Tableau | Business intelligence visualization |
 | DAX | Business calculations |
 | Power Query | Data transformation |
 
@@ -36,7 +34,7 @@ The project includes data cleaning, exploratory data analysis, business analysis
 
 - Dataset: Superstore Sales Dataset
 - Total Records: 8,399
-- Original Period: 2009–2012
+- Historical Period: 2009–2012
 - Forecast Period: 2013
 
 ## Project Workflow
@@ -83,8 +81,6 @@ The Power BI dashboard presents:
 
 ### Dashboard Screenshots
 
-Add your screenshots here:
-
 ![Dashboard Overview](Screenshots/Dashboard/Dashboard_overview.png)
 
 ![Profit Analysis](Screenshots/Dashboard/Profit_analysis.png)
@@ -95,15 +91,18 @@ Add your screenshots here:
 
 ```text
 Sales-Forecasting-Business-Analytics/
-│
 ├── Dashboard/
-├── Data/
+│   ├── Archive/
+│   └── PBIX/
+├── data/
+│   ├── raw/
+│   └── processed/
 ├── Documentation/
-├── models/
 ├── notebooks/
 ├── reports/
+│   ├── CSV_Reports/
+│   └── charts/
 ├── Screenshots/
-├── tableau/
 ├── README.md
 └── .gitignore
 ```
@@ -111,7 +110,7 @@ Sales-Forecasting-Business-Analytics/
 ## Project Files
 
 - Python analysis scripts
-- Power BI dashboard (.pbix)
+- Power BI dashboards (.pbix)
 - Business analysis reports
 - Data visualization charts
 - Dataset and processed data (subject to sharing permissions)
@@ -120,10 +119,13 @@ Sales-Forecasting-Business-Analytics/
 ## Key Results
 
 - Historical sales analyzed: 8,399 records
+- Total sales analyzed: $14,915,600.82
+- Total profit analyzed: $1,521,767.98
+- Overall profit margin: 10.20%
 - Sales forecasting developed for 2013
-- Business performance evaluated across multiple dimensions
 
 ## Author
 
-Data Analytics Portfolio Project
+Priya Patil
 
+Data Analytics Portfolio Project
